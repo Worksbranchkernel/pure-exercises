@@ -1,0 +1,2 @@
+# pure-exercises
+Random experiments
